@@ -17,10 +17,7 @@ const CONFIG = {
   biayaQris: 200,                         // biaya admin flat untuk "QRIS Instan" (isi 0 jika gratis)
 
   /* ---------- Beranda ---------- */
-  banner: [
-    "https://files.catbox.moe/qg3moz.png",
-    "https://files.catbox.moe/mme683.png"
-  ],
+  banner: BANNERS,
   teksJalan: "Selamat datang di InuuMarket • Top Up Game Murah & Cepat • Promo Spesial Diskon Besar • Proses Otomatis 24 Jam",
   keunggulan: [
     { icon: "bolt",   teks: "Proses cepat" },
