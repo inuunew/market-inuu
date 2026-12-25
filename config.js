@@ -49,8 +49,10 @@ const CONFIG = {
       judul: "Akun Premium", sub: "Langganan premium berbasis akun (BUKAN APK MOD), beli = sabar", data: databaseHiburan },
     { id: "sosmed",  label: "Layanan Sosmed",  icon: "users",   grup: "utama",
       judul: "Layanan Sosmed", sub: "Buka tab Info lalu pilih \"Apa itu Refill\" untuk penjelasan", data: databaseSosmed },
-    { id: "other",   label: "Produk Tambahan", icon: "box",     grup: "utama",
-      judul: "Jasa digital", sub: "Produk Anak Tiri", data: databaseOther }
+    { id: "website", label: "Jasa Website",   icon: "globe",   grup: "utama",
+      judul: "Jasa Website", sub: "Pembuatan website topup & portofolio", data: databaseWebsite },
+    { id: "ewallet", label: "e-Wallet",       icon: "refresh", grup: "utama",
+      judul: "e-Wallet", sub: "Convert saldo", data: databaseWallet }
   ],
 
   /* ---------- Isian yang diminta ke pembeli ----------
@@ -72,7 +74,7 @@ const CONFIG = {
   kontak: [
     { icon: "chat",      judul: "WhatsApp Admin", sub: "Fast Response 24/7",       url: "https://wa.me/6283160556330", utama: true },
     { icon: "megaphone", judul: "Saluran Admin",  sub: "Berisi informasi gabut",   url: "https://whatsapp.com/channel/0029Vb84hZx7oQhYjly35b0V" },
-    { icon: "globe",     judul: "Web Utama",      sub: "Website Utama Inuu",       url: "https://inuutyzdev.web.id" }
+    { icon: "globe",     judul: "Portofolio InuuTyzDev", sub: "inuutyz.cv", url: "https://inuutyz.cv" }
   ],
   faq: [
     { judul: "Jam online admin",
@@ -147,8 +149,15 @@ const CONFIG = {
     banner: "",
     desc: "Update Ui",
     tags: "#InuuTyzDev"
+  },
+  {
+    title: "InuuMarket Admin",
+    date: "25 DESEMBER 2026",
+    type: "INFO",
+    image: "https://files.catbox.moe/tv1rv6.jpeg",
+    desc: "Update UI: tampilan baru yang serasi dengan portofolio InuuTyzDev.",
+    tags: "#InuuTyzDev"
   }
-
 ],
 
   /* ---------- Musik ---------- */
