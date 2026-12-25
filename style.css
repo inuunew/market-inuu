@@ -404,3 +404,43 @@ details.faq p{padding-bottom:14px;color:var(--muted);font-size:.9rem}
 .perks li{border-radius:16px}
 .ticker{border-radius:16px}
 .mini-pop{border-radius:20px}
+
+/* ---------- tema portofolio ---------- */
+:root{--bg:#f7f6ff;--bg2:#eeecff;--card:#fff;--card2:#eeecff;--line:#14123b;--line2:#14123b;--ink:#14123b;--muted:#4a4770;
+--green:#5b4bff;--green-d:#5b4bff;--green-soft:#eeecff;--blue:#5b4bff;--amber:#8a6200;--bad:#c4213f;--good:#08795a;
+--f-display:'Bricolage Grotesque',system-ui,sans-serif;--f-body:'Plus Jakarta Sans',system-ui,sans-serif;color-scheme:light}
+body,.splash{background:var(--bg) radial-gradient(#14123b22 1.5px,transparent 1.5px);background-size:24px 24px}
+.top,.tabbar{background:var(--bg);box-shadow:none;border-radius:0;border:0}
+.top{border-bottom:2px solid var(--ink)}.tabbar{border-top:2px solid var(--ink)}
+.ccard,.card,.klink,.res,.panel,.mini-pop,.slide{border:2px solid var(--ink)!important;box-shadow:4px 4px 0 var(--ink);border-radius:20px}
+.ccard::after{display:none}
+.btn,.iconbtn{border:2px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink)}
+.btn.primary,.btn.primary:hover,.gtabs button[aria-pressed="true"],.ctabs button[aria-pressed="true"],.step .n{background:#5b4bff;border-color:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.cc-ic{background:var(--c,#ffd84d);border:2px solid var(--ink);color:var(--ink)}
+.ccard:nth-child(n),.klink:nth-child(n) .cc-ic{--c:#ffd84d;--c2:#ffd84d}
+.ccard:nth-child(3n+2){--c:#3ddbb0;--c2:#3ddbb0}.ccard:nth-child(3n){--c:#ff5c7a;--c2:#ff5c7a}
+.sp-box h1,.brand .bn span{background:none;color:#5b4bff;-webkit-text-fill-color:#5b4bff}
+.sec-h::after,.dots i.on,.tab.on::before,.prog i{background:#5b4bff}
+.sh-foot .tot b,.cl-p,.row.t b{color:#5b4bff}
+.slide{background:#5b4bff!important}.perks li,.ticker{background:#fff!important;border:2px solid var(--ink)!important;color:var(--ink)}
+.top{background:#5b4bff;border:0}.top .brand,.top .brand .bn span,.top small{color:#fff;-webkit-text-fill-color:#fff}
+.qa{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:20px;padding:16px;margin:14px 0;text-align:center}
+.qa a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.82rem;display:grid;justify-items:center;gap:6px;border:0;background:none;font-family:inherit}
+.qa i{font-style:normal;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#5b4bff;color:#fff;border:2px solid var(--ink)}
+.qa svg{width:22px;height:22px}
+.cgrid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:14px 8px!important;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:20px;padding:18px 10px}
+.cgrid .ccard{flex-direction:column;justify-content:flex-start;text-align:center;padding:0;gap:8px;border:0!important;box-shadow:none;background:none}
+.cgrid .cc-ch,.cgrid small{display:none}.cgrid b{font-size:.76rem;line-height:1.25}
+.soon .cc-t b::after{content:" · Segera";color:var(--muted);font-weight:500}
+.top{top:0;background:transparent!important;padding:10px 12px 0}
+.top .bar{background:#5b4bff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:22px;padding:10px 12px;gap:10px;position:relative;overflow:hidden}
+.top .bar::before{content:"";position:absolute;right:48px;top:-38px;width:92px;height:92px;border-radius:50%;background:#ff5c7a;opacity:.9}
+.top .bar::after{content:"";position:absolute;right:122px;bottom:-24px;width:48px;height:48px;border-radius:50%;background:#3ddbb0}
+.top .brand{position:relative;z-index:1;display:flex;align-items:center;gap:10px}
+.top .brand::before{content:"⚡";display:grid;place-items:center;width:42px;height:42px;flex:none;background:#ffd84d;border:2px solid #14123b;border-radius:13px;box-shadow:2px 2px 0 #14123b;-webkit-text-fill-color:#14123b;color:#14123b}
+.top .brand img:not([src]),.top .brand img[src=""]{display:none}
+.top .cartbtn{position:relative;z-index:1;margin-left:auto;background:#fff}
+.top .bar::after{display:none}
+.top .bar::before{right:38px;top:-46px;width:76px;height:76px}
+.top .brand::before{content:"";background:#ffd84d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2314123b'%3E%3Cpath d='M13 2 4 14h7l-1 8 9-12h-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+#brandLogo{display:none}
