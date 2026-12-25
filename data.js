@@ -555,7 +555,7 @@ const databaseSosmed = {
   
   
 // databaseOther
-const databaseOther = {
+const databaseWallet = {
     WalletSS: {
     name: " Fee Convert saldo",
     require: ["phone", "nominal"],
@@ -572,6 +572,10 @@ const databaseOther = {
       { name: "Allpay → e wallet apapun", price: "Rp700", status: "offline" }
     ]
   }, 
+};
+
+// databaseWebsite
+const databaseWebsite = {
   WebJas: {
     name: "Create website Topup(lihat deskripsi)",
     require: ["voucher"],
