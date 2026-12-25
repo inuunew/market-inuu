@@ -444,3 +444,10 @@ body,.splash{background:var(--bg) radial-gradient(#14123b22 1.5px,transparent 1.
 .top .bar::before{right:38px;top:-46px;width:76px;height:76px}
 .top .brand::before{content:"";background:#ffd84d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2314123b'%3E%3Cpath d='M13 2 4 14h7l-1 8 9-12h-7z'/%3E%3C/svg%3E") center/22px no-repeat}
 #brandLogo{display:none}
+/* ---------- nav melayang ---------- */
+body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}
+.tabbar{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:6px;background:#fff;border:2px solid #14123b!important;border-radius:999px;box-shadow:4px 4px 0 #14123b}
+.tabbar .tab{border-radius:999px;border:2px solid transparent;padding:6px 0}
+.tabbar .tab.on{background:#ffd84d;border-color:#14123b;color:#14123b}
+.tabbar .tab.on::before{display:none}
+.tabbar .tabs{width:100%;max-width:none;margin:0;padding:0}
