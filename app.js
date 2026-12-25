@@ -142,9 +142,10 @@ function homeHTML() {
   const dots = (C.banner || []).map((_, i) => '<i class="' + (i === 0 ? 'on' : '') + '"></i>').join('');
   const perks = (C.keunggulan || []).map((k) => '<li>' + ic(k.icon) + esc(k.teks) + '</li>').join('');
   const txt = esc(C.teksJalan) + ' &nbsp;•&nbsp; ';
-  return '<section class="hero"><div class="slider" id="slider">' + slides + '</div><div class="dots" id="dots">' + dots + '</div></section>' +
+  return '<nav class="qa"><a href="#beranda" onclick="document.getElementById(\'cartBtn\').click();return false"><i>' + ic('cart') + '</i>Keranjang</a><a href="#kalkulator"><i>' + ic('calc') + '</i>Kalkulator</a><a href="#info"><i>' + ic('headset') + '</i>Bantuan</a></nav>' +
+    '<section class="hero"><div class="slider" id="slider">' + slides + '</div><div class="dots" id="dots">' + dots + '</div></section>' +
     '<div class="ticker">' + ic('megaphone') + '<div class="tk-wrap"><span class="tk-text">' + txt + txt + '</span></div></div>' +
-    '<ul class="perks">' + perks + '</ul>' +
+    
     '<div class="search">' + ic('search') + '<input id="hq" type="search" placeholder="Cari game atau layanan" autocomplete="off" aria-label="Cari produk"></div>' +
     '<div id="homeList"></div>';
 }
@@ -162,7 +163,7 @@ function homeList(q) {
       return '<a class="ccard" href="#kategori-' + esc(c.id) + '"><span class="cc-ic">' + ic(c.icon) + '</span><span class="cc-t"><b>' + esc(c.label) + '</b><small>' + n + ' produk</small></span><span class="cc-ch">' + ic('chevron') + '</span></a>';
     }).join('');
     return '<section class="sec"><div class="sec-h"><h2>' + esc(gi.judul) + '</h2><p>' + esc(gi.sub) + '</p></div><div class="cgrid">' + cards + '</div></section>';
-  }).join('');
+  }).join('') + '<section class="sec soon"><div class="sec-h"><h2>Layanan Lainnya</h2><p>Segera hadir</p></div><div class="cgrid">' + [['bolt','Token PLN'],['chat','Script Bot']].map(([i,t]) => '<div class="ccard"><span class="cc-ic">' + ic(i) + '</span><span class="cc-t"><b>' + t + '</b></span></div>').join('') + '</div></section>';
 }
 function bindHome() {
   const out = $('homeList');
