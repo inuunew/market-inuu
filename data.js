@@ -561,8 +561,8 @@ const databaseWallet = {
     require: ["phone", "nominal"],
     image: "https://files.catbox.moe/2klckj.png",
     qris: false,
-    desc: "Segera Hadir",
-    detail: "Belum Tersedia",
+    desc: "Convert saldo Allpay ke e-wallet pilihanmu",
+detail: "Isi nomor tujuan dan nominal. Admin akan mengonfirmasi setelah pembayaran.",
     items: [
       { name: "Allpay → Dana", price: "Rp550", status: "online" },
       { name: "Allpay → Gopay", price: "Rp800", status: "online" },
